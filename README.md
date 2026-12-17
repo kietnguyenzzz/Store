@@ -203,4 +203,4 @@ Bao phủ 15 kịch bản trọng yếu: phân quyền đăng ký, mã hóa AES-
 
 ## 📄 Giấy phép
 
-Phát hành theo giấy phép **MIT** — bạn có thể tự do sử dụng, tùy biến và triển khai thương mại.
+...

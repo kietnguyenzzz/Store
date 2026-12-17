@@ -1,0 +1,10 @@
+.env
+/vendor/
+/storage/logs/*.log
+/storage/sessions/sess_*
+/storage/packages/*.zip
+/storage/*.sqlite
+/public/uploads/thumbnails/*
+!/public/uploads/thumbnails/.gitkeep
+/public/uploads/gallery/*
+!/public/uploads/gallery/.gitkeep
